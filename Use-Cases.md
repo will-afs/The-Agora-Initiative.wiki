@@ -19,15 +19,4 @@
 ### Community Chief
 ![Community Chief Use Cases](https://user-images.githubusercontent.com/56768236/125492672-3bc2deda-37f3-4e12-a9f5-78deb165d518.JPG)
 
-# Domain model
-## Claim
-
-## Profile
-
-## Community
-
-## Search
-
-## Conversation
-
 
