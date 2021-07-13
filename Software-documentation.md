@@ -1,23 +1,33 @@
-Functionnal analysis
-====================
-![Use case diagrams](https://user-images.githubusercontent.com/56768236/125358191-e4395a80-e368-11eb-823f-78f05c85166e.png)
+# Functionnal analysis
 
+## Legend
+![Functionnal analysis legend table](https://user-images.githubusercontent.com/56768236/125491268-989433f1-7b9a-410d-9b54-09314e451461.JPG)
 
-Domain model
-============
-Claim
------
+![Functionnal analysis legend color code](https://user-images.githubusercontent.com/56768236/125491417-d9366f7c-d89e-4caf-a890-cacec0e90c11.JPG)
 
-Profile
--------
+## Use Cases
 
-Community
----------
+### Visitor
+![Visitor Use Cases](https://user-images.githubusercontent.com/56768236/125492514-36f8e847-81a0-422b-94f8-cfe1206665ae.JPG)
 
-Search
-------
+### Citizen
+![Citizen Use Cases](https://user-images.githubusercontent.com/56768236/125492897-295f99b3-9bbb-4b9a-a36d-c93445e412a2.JPG)
 
-Conversation
-------------
+### Community Member
+![Community Member Use Cases](https://user-images.githubusercontent.com/56768236/125492678-2dc6b96f-a65c-467b-8696-a2715bb5e868.JPG)
+
+### Community Chief
+![Community Chief Use Cases](https://user-images.githubusercontent.com/56768236/125492672-3bc2deda-37f3-4e12-a9f5-78deb165d518.JPG)
+
+# Domain model
+## Claim
+
+## Profile
+
+## Community
+
+## Search
+
+## Conversation
 
 
